@@ -12,7 +12,7 @@ Each member evaluates **one SLAM system of their own choice**. Everything else i
 |---|---|---|---|
 | Elias Bitsch | VGGT-Long, MASt3R-SLAM (FAST-LIO2 as pipeline check) | monocular RGB | done (3 sequences x 5 runs) |
 | Philip Stix | GLIM | 3D LiDAR (Livox MID-360) + IMU | system chosen, runner to do |
-| Viktoriia Ovdiienko | *to be chosen* | | |
+| Viktoriia Ovdiienko | MASt3R-SLAM (analysis and paper part; runs by Elias) | monocular RGB | paper part done (PR #3) |
 | Jiayi Zhou | ORB-SLAM3 | RGB-D (D435i) + IMU (D435i | system chosen |
 
 📄 **Read first:** [docs/PLAN.md](docs/PLAN.md) (full plan, methodology, timeline) and [docs/literature.md](docs/literature.md).
